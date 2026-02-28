@@ -1,0 +1,63 @@
+# ── Environment / Secrets ──────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+*.env
+
+# ── Node / Next.js ─────────────────────────────────────────────────────────────
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+
+# ── frontend2 (Vite) build artefacts ──────────────────────────────────────────
+frontend2/node_modules/
+frontend2/dist/
+frontend2/.env
+frontend2/.env.local
+
+# ── Temp / zip ─────────────────────────────────────────────────────────────────
+ghost-forge-arena-tmp/
+ghost-forge-arena-main.zip
+*.zip
+
+# ── Python ─────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.mypy_cache/
+.ruff_cache/
+
+# ── Foundry / Solidity ─────────────────────────────────────────────────────────
+contracts/out/
+contracts/cache/
+contracts/broadcast/*/dry-run/
+# broadcast klasörü deploy kanıtını tutar, commit atmak istersen aç:
+# contracts/broadcast/
+
+# ── macOS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── IDE ────────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# ── Logs ──────────────────────────────────────────────────────────────────────
+*.log
+logs/
